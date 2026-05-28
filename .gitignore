@@ -1,0 +1,41 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Mac/Linux
+.DS_Store
+
+# LangSmith / Logs
+*.log
+
+# Vector DB / Data
+faiss_index/
+*.faiss
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
+
+# Build Files
+dist/
+build/
+*.egg-info/
+
+# Uploaded Files
+data/
+
+# Screenshots
+screenshot/
